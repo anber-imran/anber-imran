@@ -1,6 +1,14 @@
 # Anber Imran
 
-I build data pipelines for learning applications with Python and SQL. I’m interested in two questions about AI tutors. Is the lesson still current? Can the tutor trust the learner’s activity history?
+I build Python and SQL pipelines for learning applications. My projects explore how to keep a tutor’s source material current, detect unreliable scores and handle duplicate learner activity.
+
+## [Data Quality Monitor with PostgreSQL](https://github.com/anber-imran/data-quality-monitor-postgres)
+
+**What if every score is valid but the class average falls from 80 to 41?** This monitor compares new CSV exports with recent passing batches. It flags unexpected shifts, isolates invalid records and preserves the last trusted snapshot for downstream queries.
+
+Python · PostgreSQL · SQL views · Docker · GitHub Actions
+
+[Run the demo](https://github.com/anber-imran/data-quality-monitor-postgres#quick-start) · [Investigate an alert](https://github.com/anber-imran/data-quality-monitor-postgres#investigate-an-alert) · [Read the validation rules](https://github.com/anber-imran/data-quality-monitor-postgres/blob/main/quality.py)
 
 ## [RAG Search with PostgreSQL](https://github.com/anber-imran/rag-search-postgres)
 
